@@ -11,5 +11,5 @@ export const siteConfig = {
   linkedin: "https://www.linkedin.com/in/prathamesh-rane-907213192/",
   github: "https://github.com/prathameshrane08",
 
-  cv: "/Prathamesh_Rane_CV.pdf",
+  cv: "/CV_Prathamesh_Rane.pdf",
 };
